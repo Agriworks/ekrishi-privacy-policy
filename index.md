@@ -1,8 +1,7 @@
-
 # Privacy Policy – eKrishi Data Sync
 
-**Effective Date:** [Effective Date]  
-**Last Updated:** [Last Updated Date]
+**Effective Date:** 10-12-2026  
+**Last Updated:** 10-12-2026
 
 ## 1. Introduction
 
@@ -191,16 +190,10 @@ Any changes will be published on this webpage along with the updated revision da
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or the processing of your information, please contact us.
 
-**Company Name:** [Registered Company Name]
+**Company Name:** Centre for Sustainable Agriculture
 
 **Application Name:** eKrishi Data Sync
 
-**Email:** [Official Privacy or Support Email]
-
-**Website:** [Official Company Website]
-
-**Address:** [Registered Company Address]
-
 ---
 
-Copyright © 2026 [Company Name]. All rights reserved.
+Copyright © 2026 Centre for Sustainable Agriculture. All rights reserved.
